@@ -1,0 +1,12 @@
+mode=live
+source=""
+imbalance=0.25
+deviation_bps=0.01
+sample_ns=100000000
+stale_ns=3000000000
+max_delay_pct=off
+max_delay_ns=250000000
+from_ns=0
+until_ns=0
+horizons_ns=100000000 500000000 1000000000 
+symbols=BTC/USD ETH/USD 

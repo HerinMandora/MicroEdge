@@ -1,0 +1,3 @@
+queue,frames,frames_per_s,peak_slots,recorded_overflows,invalid_frames,transport_drops
+spsc,37700,545307,1024,0,0,0
+mutex,37700,654163,1024,0,0,0

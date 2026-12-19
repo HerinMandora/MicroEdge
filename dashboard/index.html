@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121516"><title>MicroEdge</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<h1>MicroEdge</h1>
+<div class="controls"><label>Instrument <select id="pair"></select></label>
+<span id="session"></span><strong id="status" role="status">Connecting</strong></div>
+<section>
+<div class="quote-strip"><div><label>Best bid</label><strong id="bid" class="green">—</strong></div><div><label>Best ask</label><strong id="ask" class="red">—</strong></div><div><label>Mid-price</label><strong id="mid">—</strong></div><div><label>Spread</label><strong id="spread">—</strong></div><div><label>Microprice</label><strong id="micro">—</strong></div></div>
+<div class="workgrid"><div class="stack"><article><div class="card-head"><h2>Price dynamics</h2><small>USD</small></div><div class="legend"><span class="key blue"></span>Mid-price <span class="key mint"></span>Microprice</div><canvas id="priceChart" aria-label="Mid-price and microprice by session time"></canvas></article>
+<article><div class="card-head"><h2>Order book imbalance</h2><small>−1 to +1</small></div><div class="legend"><span class="key mint"></span>Top 1 <b id="obi1">—</b><span class="key blue"></span>Top 5 <b id="obi5">—</b><span class="key gold"></span>Top 10 <b id="obi10">—</b></div><canvas id="obiChart" aria-label="Imbalance by depth"></canvas></article></div>
+<article id="book"><div class="card-head"><h2>Level 2 order book</h2><small>10 levels</small></div>
+<div class="book-tables"><div><h3 class="green">Bids</h3><table><thead><tr><th>Price</th><th>Qty</th><th>Cum.</th></tr></thead><tbody id="bids"></tbody></table></div>
+<div><h3 class="red">Asks</h3><table><thead><tr><th>Price</th><th>Qty</th><th>Cum.</th></tr></thead><tbody id="asks"></tbody></table></div></div>
+<div class="liquidity"><div class="line"><h3>Depth distribution</h3><small id="baseUnit"></small></div><div class="balance"><i id="balance"></i></div><div class="line mono"><span class="green" id="volB">—</span><span class="red" id="volA">—</span></div></div>
+<div class="detail"><span>Rolling volatility <small>64 returns</small></span><b id="vol">—</b></div><div class="detail"><span>Relative spread</span><b id="bps">—</b></div></article></div></section>
+<div class="two"><article id="signals"><div class="card-head"><h2>Prediction monitor</h2><small>E / Combined</small></div><div class="signal-line"><strong id="call">—</strong><label>Horizon (ms) <select id="horizon" aria-label="Prediction horizon"></select></label></div>
+<div class="scroll"><table><thead><tr><th>Session time</th><th>Call</th><th>Outcome</th><th>Delay</th><th>Result</th></tr></thead><tbody id="history"></tbody></table></div></article>
+<article id="research"><div class="card-head"><h2>Research analytics</h2><small id="selectedH">—</small></div><div class="scroll"><table><thead><tr><th>Strategy</th><th>Evaluated</th><th>Three-class accuracy</th><th>Moving accuracy</th><th>Correct / actual moves</th><th>Coverage</th><th>Invalid rate</th></tr></thead><tbody id="strategies"></tbody></table></div><div class="research-sub"><label>Strategy detail <select id="strategy" aria-label="Strategy for matrix and horizon comparison"></select></label><small>Rows = call · columns = outcome</small></div><table class="matrix"><thead><tr><th></th><th>Down</th><th>Flat</th><th>Up</th></tr></thead><tbody id="matrix"></tbody></table>
+<p id="outcomes"></p><div class="research-sub"><h3>Accuracy by horizon</h3></div>
+<div class="scroll"><table><thead><tr><th>Horizon</th><th>Evaluated</th><th>Invalid</th><th>Three-class accuracy</th><th>Moving accuracy</th><th>Correct / actual moves</th><th>Delay limit</th></tr></thead><tbody id="horizons"></tbody></table></div></article></div>
+<article id="system"><div class="card-head"><h2>System telemetry</h2><small>Local processing</small></div><div class="telemetry" id="telemetry"></div></article>
+<footer><span id="clock">—</span></footer></main><script src="/app.js"></script></body></html>
+

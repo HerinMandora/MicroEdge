@@ -1,0 +1,22 @@
+capture="data/btc-usd-sample.jsonl"
+passes=100
+verified_books_per_pass=301
+compiler=14.2.0
+build=Release -O3 -DNDEBUG
+kernel=6.18.64
+arch=x86_64
+model name	: AMD EPYC 9V45 96-Core Processor
+hardware_threads=9
+peak_rss_kib=4700
+warmup_passes=1
+input_preloaded=true
+dashboard=false
+recording=false
+symbols=BTC/USD 
+horizons_ns=100000000 500000000 1000000000 
+sample_ns=100000000
+max_delay_pct=off
+max_delay_ns=250000000
+stale_ns=3000000000
+imbalance=0.25
+deviation_bps=0.01

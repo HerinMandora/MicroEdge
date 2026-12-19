@@ -1,0 +1,32 @@
+:root { color-scheme: dark; font: 14px system-ui, sans-serif; background: #252525; color: #eee; }
+* { box-sizing: border-box; }
+main { max-width: 1400px; margin: auto; padding: 12px; }
+h1 { font-size: 22px; margin: 0 0 8px; }
+h2 { font-size: 16px; margin: 0; }
+h3 { font-size: 14px; margin: 8px 0; }
+select { font: inherit; background: #303030; color: inherit; border: 1px solid #777; }
+article { padding: 10px 0; border-top: 1px solid #666; min-width: 0; }
+.controls, .card-head, .signal-line, .research-sub, .detail, .line, .legend { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 5px 0; }
+.quote-strip, .telemetry { display: flex; flex-wrap: wrap; margin: 12px 0; gap: 8px 20px; }
+.quote-strip label, .telemetry label { display: block; color: #ccc; }
+strong, b, table, .mono, footer { font-family: ui-monospace, monospace; }
+.workgrid, .book-tables { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.two { margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th, td { padding: 3px 5px; border: 1px solid #555; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { background: #303030; font-weight: normal; }
+.scroll { overflow-x: auto; }
+canvas { width: 100%; height: 140px; display: block; }
+.key { width: 12px; height: 2px; align-self: center; }
+.blue { background: #97b7d8; } .mint { background: #ddd; } .gold { background: #d7bd87; }
+.green { color: #9fcca7; } .red { color: #e2a49f; }
+.balance { height: 4px; background: #555; }
+.balance.active { background: #ad7772; }
+.balance i { display: block; height: inherit; background: #729e7a; }
+.depth-cell { position: relative; isolation: isolate; }
+.depth-cell i { position: absolute; inset: 0 0 0 auto; z-index: -1; background: #344339; }
+.ask-cell i { background: #493938; }
+small, footer { color: #bbb; }
+@media (max-width: 850px) { .workgrid { grid-template-columns: 1fr; } }
+@media (max-width: 550px) { .book-tables { grid-template-columns: 1fr; } }
